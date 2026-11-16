@@ -4,6 +4,10 @@
     "Name": "1Password"
   },
   {
+    "AAGUID": "8576631b-d4a0-427f-5773-0ec71c9e0279",
+    "Name": "Access FIDO"
+  },
+  {
     "AAGUID": "50a45b0c-80e7-f944-bf29-f552bfa2e048",
     "Name": "ACS FIDO Authenticator"
   },
@@ -194,6 +198,10 @@
   {
     "AAGUID": "b9f6b7b6-f929-4189-bca9-dd951240c132",
     "Name": "Deepnet SafeKey/Classic (USB)"
+  },
+  {
+    "AAGUID": "d53e7a41-8c2f-4b6e-9a07-3c51e2946b1f",
+    "Name": "DeepVault Password Manager"
   },
   {
     "AAGUID": "de503f9c-21a4-4f76-b4b7-558eb55c6f89",
@@ -444,11 +452,11 @@
     "Name": "GoTrust Cyber Key"
   },
   {
-    "AAGUID": "6169eb16-f87a-42d8-978d-e1ac0c3f319f",
+    "AAGUID": "9f0d8150-baa5-4c00-9299-ad62c8bb4e87",
     "Name": "GoTrust Idem Card"
   },
   {
-    "AAGUID": "9f0d8150-baa5-4c00-9299-ad62c8bb4e87",
+    "AAGUID": "c6d7e8f9-a0b1-4c2d-8e3f-4a5b6c7d8e9f",
     "Name": "GoTrust Idem Card"
   },
   {
@@ -461,6 +469,10 @@
   },
   {
     "AAGUID": "72a2b5b1-95a5-4df9-a881-4192aff4f72e",
+    "Name": "GoTrust Idem Key mini"
+  },
+  {
+    "AAGUID": "8159a550-8be4-45f7-af80-2e5944f9cb6d",
     "Name": "GoTrust Idem Key mini"
   },
   {
@@ -584,6 +596,10 @@
     "Name": "Ideem ZSM FIDO2 Authenticator"
   },
   {
+    "AAGUID": "6169eb16-f87a-42d8-978d-e1ac0c3f319f",
+    "Name": "IDEMIA Access FIDO Smart Card"
+  },
+  {
     "AAGUID": "e50e32f3-02ec-4afb-bdac-7205d12629df",
     "Name": "IDEMIA FIDO Card"
   },
@@ -686,6 +702,10 @@
   {
     "AAGUID": "d91c5288-0ef0-49b7-b8ae-21ca0aa6b3f3",
     "Name": "KEY-ID FIDO2 Authenticator"
+  },
+  {
+    "AAGUID": "99ed6c29-4573-4847-816d-78ad8f1c75ef",
+    "Name": "Keyek FIDO2 Authenticator"
   },
   {
     "AAGUID": "69840def-9dcf-4632-bf87-6ac2e451b4f5",
@@ -872,12 +892,20 @@
     "Name": "OPPO FIDO2 Authenticator"
   },
   {
+    "AAGUID": "efa165bc-fa36-4b4d-90e8-f8caeb88602c",
+    "Name": "PalmFaith Scout FIDO2 Authenticator"
+  },
+  {
     "AAGUID": "5ca471bb-a56d-46ad-a496-67e70e9ed9fb",
     "Name": "Parcel"
   },
   {
     "AAGUID": "87f5ec51-f721-4feb-9fe4-be18c4971894",
     "Name": "PassCard"
+  },
+  {
+    "AAGUID": "eb47c8d0-bd15-4227-b469-8ff90d433045",
+    "Name": "PassHulk"
   },
   {
     "AAGUID": "70617373-7761-6c6c-6669-646f32303236",
@@ -954,6 +982,18 @@
   {
     "AAGUID": "23786452-f02d-4344-87ed-aaf703726881",
     "Name": "SafeNet eToken Fusion CC"
+  },
+  {
+    "AAGUID": "9152406a-de8e-46dd-8685-3875c067e486",
+    "Name": "SafeNet eToken Fusion NFC 930C FIDO2.1"
+  },
+  {
+    "AAGUID": "bdf4ac2c-13a2-4a08-bc3b-8a511c99ac96",
+    "Name": "SafeNet IDPrime CL FIDO2.1 - Desfire EV3C"
+  },
+  {
+    "AAGUID": "0b4f3699-4016-4fa5-8e32-9948e0dce59c",
+    "Name": "SafeNet IDPrime CL FIDO2.1 - Desfire EV3C Enterprise Extended"
   },
   {
     "AAGUID": "53414d53-554e-4700-0000-000000000000",
@@ -1294,10 +1334,6 @@
   {
     "AAGUID": "09619fbf-d75e-4a62-be1d-fe4d240864ae",
     "Name": "VeriMark(TM) Guard 2.1 Fingerprint Security Key"
-  },
-  {
-    "AAGUID": "99ed6c29-4573-4847-816d-78ad8f1c75ef",
-    "Name": "VeroCard FIDO2 Authenticator"
   },
   {
     "AAGUID": "5fdb81b8-53f0-4967-a881-f5ec26fe4d18",

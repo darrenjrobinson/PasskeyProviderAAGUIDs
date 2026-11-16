@@ -137,6 +137,7 @@ Get-AAGUIDs -MDS -cache
 AAGUID                               Name
 ------                               ----
 bada5566-a7aa-401f-bd96-45619a55120d 1Password
+8576631b-d4a0-427f-5773-0ec71c9e0279 Access FIDO
 50a45b0c-80e7-f944-bf29-f552bfa2e048 ACS FIDO Authenticator
 973446ca-e21c-9a9b-99f5-9b985a67af0f ACS FIDO Authenticator Card
 c89e6a38-6c00-5426-5aa5-c9cbf48f0382 ACS FIDO Authenticator NFC
@@ -185,6 +186,7 @@ c1288a5c-d66b-495c-a68f-4e81f9ec5b53 Deepnet SafeKey/Classic (FP) XF
 357f2718-434f-4124-8a58-7e28c5e4a2fc Deepnet SafeKey/Classic (NFC)
 b12eac35-586c-4809-a4b1-d81af6c305cf Deepnet SafeKey/Classic (NFC)
 b9f6b7b6-f929-4189-bca9-dd951240c132 Deepnet SafeKey/Classic (USB)
+d53e7a41-8c2f-4b6e-9a07-3c51e2946b1f DeepVault Password Manager
 de503f9c-21a4-4f76-b4b7-558eb55c6f89 Devolutions
 771b48fd-d3d4-4f74-9232-fc157ab0507a Edge on Mac
 1105e4ed-af1d-02ff-ffff-ffffffffffff Egomet FIDO2 Authenticator for Android
@@ -247,11 +249,12 @@ c09b3399-4a3d-306c-7bdc-967fef47241f Giesecke+Devrient StarSign FIDO Card 2.1
 ea9b8d66-4d01-1d21-3ce4-b6b48cb575d4 Google Password Manager
 42b4fb4a-2866-43b2-9bf7-6c6669c2e5d3 Google Titan Security Key v2
 6d4aa745-dad5-40c4-b9b4-6a252fcee70f GoTrust Cyber Key
-6169eb16-f87a-42d8-978d-e1ac0c3f319f GoTrust Idem Card
 9f0d8150-baa5-4c00-9299-ad62c8bb4e87 GoTrust Idem Card
+c6d7e8f9-a0b1-4c2d-8e3f-4a5b6c7d8e9f GoTrust Idem Card
 3b1adb99-0dfe-46fd-90b8-7f7614a4de2a GoTrust Idem Key
 c611b55c-77b2-4527-8082-590e931b2f08 GoTrust Idem Key
 72a2b5b1-95a5-4df9-a881-4192aff4f72e GoTrust Idem Key mini
+8159a550-8be4-45f7-af80-2e5944f9cb6d GoTrust Idem Key mini
 773c30d9-5919-4e96-a4f5-db65e95cf890 GSTAG OAK FIDO2 Authenticator
 d49b2120-b865-4191-8cea-be84a52b0485 Heimlane Vault
 da583154-ce16-4cdf-9fe6-1dba788c0998 Hey Be Safe
@@ -282,6 +285,7 @@ bb405265-40cf-4115-93e5-a332c1968d8c ID-One Card
 f2145e86-211e-4931-b874-e22bba7d01cc ID-One Key
 e86addcd-7711-47e5-b42a-c18257b0bf61 IDCore 3121 Fido
 5e264d9d-28ef-4d34-95b4-5941e7a4faa8 Ideem ZSM FIDO2 Authenticator
+6169eb16-f87a-42d8-978d-e1ac0c3f319f IDEMIA Access FIDO Smart Card
 e50e32f3-02ec-4afb-bdac-7205d12629df IDEMIA FIDO Card
 8d1b1fcb-3c76-49a9-9129-5515b346aa02 IDEMIA ID-ONE Card
 3fd410dc-8ab7-4b86-a1cb-c7174620b2dc IDEMIA SOLVO Fly 80 R1 FIDO Card Draft
@@ -308,6 +312,7 @@ eaecdef2-1c31-5634-8639-f1cbd9c00a08 KeePassDX
 fdb141b2-5d84-443e-8a35-4698c205a502 KeePassXC
 0ea242b4-43c4-4a1b-8b17-dd6d0b6baec6 Keeper
 d91c5288-0ef0-49b7-b8ae-21ca0aa6b3f3 KEY-ID FIDO2 Authenticator
+99ed6c29-4573-4847-816d-78ad8f1c75ef Keyek FIDO2 Authenticator
 69840def-9dcf-4632-bf87-6ac2e451b4f5 Keyholm
 d61d3b87-3e7c-4aea-9c50-441c371903ad KeyVault Secp256R1 FIDO2 CTAP2 Authenticator
 4b3f8944-d4f2-4d21-bb19-764a986ec160 KeyXentic FIDO2 Secp256R1 FIDO2 CTAP2 Authenticator
@@ -354,8 +359,10 @@ bc2fe499-0d8e-4ffe-96f3-94a82840cf8c OCTATCO EzQuant FIDO2 AUTHENTICATOR
 998f358b-2dd2-4cbe-a43a-e8107438dfb3 OnlyKey Secp256R1 FIDO2 CTAP2 Authenticator
 664d9f67-84a2-412a-9ff7-b4f7d8ee6d05 OpenSK authenticator
 6f706c75-7366-6964-6f2d-70732d303031 OPPO FIDO2 Authenticator
+efa165bc-fa36-4b4d-90e8-f8caeb88602c PalmFaith Scout FIDO2 Authenticator
 5ca471bb-a56d-46ad-a496-67e70e9ed9fb Parcel
 87f5ec51-f721-4feb-9fe4-be18c4971894 PassCard
+eb47c8d0-bd15-4227-b469-8ff90d433045 PassHulk
 70617373-7761-6c6c-6669-646f32303236 Passwall
 53e7a7a5-e75f-4d3d-9483-12fc779cdf23 Password Depot
 16a5a15d-7244-4563-856d-a5167d8b9783 Pleasant Password Server
@@ -375,6 +382,9 @@ d350af52-0351-4ba2-acd3-dfeeadc3f764 pwSafe
 efb96b10-a9ee-4b6c-a4a9-d32125ccd4a4 Safenet eToken FIDO
 74820b05-a6c9-40f9-8fb0-9f86aca93998 SafeNet eToken Fusion
 23786452-f02d-4344-87ed-aaf703726881 SafeNet eToken Fusion CC
+9152406a-de8e-46dd-8685-3875c067e486 SafeNet eToken Fusion NFC 930C FIDO2.1
+bdf4ac2c-13a2-4a08-bc3b-8a511c99ac96 SafeNet IDPrime CL FIDO2.1 - Desfire EV3C
+0b4f3699-4016-4fa5-8e32-9948e0dce59c SafeNet IDPrime CL FIDO2.1 - Desfire EV3C Enterprise Extended
 53414d53-554e-4700-0000-000000000000 Samsung Pass
 dee49ee1-11cb-47b6-bed0-8e995e67a0fb SECORA Connect SLS21 D1 FIDO 2.1 v1.0 by Infineon - Consumer Edition
 3b3faa7b-2c56-4489-bcd3-53b83ee75768 SECORA Connect SLS21 D1 FIDO 2.1 v1.0 by Infineon - Enterprise Edition
@@ -460,7 +470,6 @@ d94a29d9-52dd-4247-9c2d-8b818b610389 VeriMark Guard Fingerprint Key
 76692dc1-c56a-48d9-8e7d-31b5ced430ac VeriMark NFC+ USB-A Security Key
 ee7fa1e0-9539-432f-bd43-9c2fc6d4f311 VeriMark NFC+ USB-C Security Key
 09619fbf-d75e-4a62-be1d-fe4d240864ae VeriMark(TM) Guard 2.1 Fingerprint Security Key
-99ed6c29-4573-4847-816d-78ad8f1c75ef VeroCard FIDO2 Authenticator
 5fdb81b8-53f0-4967-a881-f5ec26fe4d18 VinCSS FIDO2 Authenticator
 9012593f-43e4-4461-a97a-d92777b55d74 VinCSS FIDO2 Fingerprint
 8791f7dc-418b-4510-bbf5-3baf30715324 Virtual FIDO2 authenticator for Linux-based systems
