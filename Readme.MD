@@ -286,6 +286,7 @@ f2145e86-211e-4931-b874-e22bba7d01cc ID-One Key
 e86addcd-7711-47e5-b42a-c18257b0bf61 IDCore 3121 Fido
 5e264d9d-28ef-4d34-95b4-5941e7a4faa8 Ideem ZSM FIDO2 Authenticator
 6169eb16-f87a-42d8-978d-e1ac0c3f319f IDEMIA Access FIDO Smart Card
+23485084-2d0d-49e1-9b7d-b1a63cd8c891 IDEMIA Cosmo FIDO R2 USB-C FIPS E
 e50e32f3-02ec-4afb-bdac-7205d12629df IDEMIA FIDO Card
 8d1b1fcb-3c76-49a9-9129-5515b346aa02 IDEMIA ID-ONE Card
 3fd410dc-8ab7-4b86-a1cb-c7174620b2dc IDEMIA SOLVO Fly 80 R1 FIDO Card Draft
@@ -311,6 +312,7 @@ eaecdef2-1c31-5634-8639-f1cbd9c00a08 KeePassDX
 9addb28c-b46f-4402-808f-019651441ff3 KeePassPasskey
 fdb141b2-5d84-443e-8a35-4698c205a502 KeePassXC
 0ea242b4-43c4-4a1b-8b17-dd6d0b6baec6 Keeper
+a3b129e7-c506-4636-93af-f263c305f1dd KeltKey for Android, passkeys bound to the phone, with every key kept in its StrongBox security chip or trusted execution environment
 d91c5288-0ef0-49b7-b8ae-21ca0aa6b3f3 KEY-ID FIDO2 Authenticator
 99ed6c29-4573-4847-816d-78ad8f1c75ef Keyek FIDO2 Authenticator
 69840def-9dcf-4632-bf87-6ac2e451b4f5 Keyholm

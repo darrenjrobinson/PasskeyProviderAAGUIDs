@@ -1,6 +1,6 @@
 @{
     RootModule           = 'PasskeyProviderAAGUIDs.psm1'
-    ModuleVersion        = '1.0.3'
+    ModuleVersion        = '1.0.4'
     GUID                 = '3deeae5e-dadd-420e-8523-ec6e7cdfd9c9'
     Author               = 'Darren J Robinson'
     Copyright            = '(c) 2024. All rights reserved.'
